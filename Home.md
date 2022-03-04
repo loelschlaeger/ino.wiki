@@ -1,5 +1,15 @@
 ## The ino object
 
+Default structure:
+```
+List of 4
+  $ f             : NA
+  $ data          : NA
+  $ optimizer     : NA
+  $ optimizations : NA
+```
+
+General structure:
 ```
 List of 4
   $ f             : List of 3
