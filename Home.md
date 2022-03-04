@@ -1,1 +1,27 @@
-Welcome to the ino wiki!
+## The ino object
+
+```
+List of 4
+  $ f             : List of 3
+                      $ f    : function
+                      $ npar : integer
+                      $ add  : List
+  $ data          : List
+                      $ [[1]] : data.frame or matrix
+                      $ ...
+  $ optimizer     : List
+                      $ [[1]] : optimizer
+                                  $ fun  : function
+                                  $ args : List
+                                  $ out  : List of 2
+                                             $ value    : character
+                                             $ estimate : character
+                      $ ...
+  $ optimizations : List
+```
+
+## The specification functions
+
+## The strategies
+
+## The evaluations
