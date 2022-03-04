@@ -28,6 +28,11 @@ List of 4
                                              $ estimate : character
                       $ ...
   $ optimizations : List
+                      $ [[1]] : List of 3
+                                  $ strategy : character
+                                  $ res      : List
+                                  $ time     : difftime
+                      $ ...
 ```
 
 ## The specification functions
